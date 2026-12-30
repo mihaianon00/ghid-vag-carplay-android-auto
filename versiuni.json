@@ -358,6 +358,76 @@
    "pre": false,
    "url": "https://github.com/lipedesign/mib3-moi3-altscreen/commits"
   },
+  "fifthBro/mh2p-cluster": {
+   "tag": "v1288",
+   "name": "Android Auto and Apple CarPlay maps in your instrument cluster - v1288",
+   "date": "2026-12-11",
+   "pre": false,
+   "url": "https://github.com/fifthBro/mh2p-cluster/releases/tag/v1288"
+  },
+  "LawPaul/MH2p_SD_ModKit": {
+   "tag": "",
+   "name": "",
+   "date": "2025-03-04",
+   "pre": false,
+   "url": "https://github.com/LawPaul/MH2p_SD_ModKit/commits"
+  },
+  "LawPaul/MH2p_CarPlay_FullScreen": {
+   "tag": "",
+   "name": "",
+   "date": "2025-12-02",
+   "pre": false,
+   "url": "https://github.com/LawPaul/MH2p_CarPlay_FullScreen/commits"
+  },
+  "audijiJQ/AUDI_MH2P_Altscreen_Carplay-maps": {
+   "tag": "",
+   "name": "",
+   "date": "2026-11-25",
+   "pre": false,
+   "url": "https://github.com/audijiJQ/AUDI_MH2P_Altscreen_Carplay-maps/commits"
+  },
+  "omonob/Audi-MH2P-CarPlay-Maps": {
+   "tag": "v1.0.0-test.1",
+   "name": "MH2P CarPlay 通用包 V1 测试版",
+   "date": "2026-11-04",
+   "pre": true,
+   "url": "https://github.com/omonob/Audi-MH2P-CarPlay-Maps/releases/tag/v1.0.0-test.1"
+  },
+  "jilleb/lg-moi3-hmi-plus": {
+   "tag": "v1.3beta",
+   "name": "HMI+ v1.3 Beta: CarPlay cluster maps, and much more!",
+   "date": "2026-12-28",
+   "pre": false,
+   "url": "https://github.com/jilleb/lg-moi3-hmi-plus/releases/tag/v1.3beta"
+  },
+  "lonsdaleite/lg-moi3-fixes": {
+   "tag": "v1.4.0",
+   "name": "LG MOI3 Fixes 1.4.0",
+   "date": "2026-12-29",
+   "pre": false,
+   "url": "https://github.com/lonsdaleite/lg-moi3-fixes/releases/tag/v1.4.0"
+  },
+  "edzenis/mib2high-carplay-altscreen-rgi": {
+   "tag": "altscreen-v1.1",
+   "name": "AltScreen v1.1 — K2161 Virtual Cockpit / HUD",
+   "date": "2026-11-17",
+   "pre": false,
+   "url": "https://github.com/edzenis/mib2high-carplay-altscreen-rgi/releases/tag/altscreen-v1.1"
+  },
+  "tfourj/MIB2-Patcher": {
+   "tag": "v2.0.0-rc4",
+   "name": "MIB2-Patcher v2.0.0-rc4",
+   "date": "2026-12-25",
+   "pre": false,
+   "url": "https://github.com/tfourj/MIB2-Patcher/releases/tag/v2.0.0-rc4"
+  },
+  "rkasinsky/audi-MIBDash": {
+   "tag": "v1.6.4-rc.1",
+   "name": "MIBDash CREC 1.6.4-rc.1 · ESP32-C3 1.3.23",
+   "date": "2026-12-27",
+   "pre": true,
+   "url": "https://github.com/rkasinsky/audi-MIBDash/releases/tag/v1.6.4-rc.1"
+  },
   "Gadzhovski/mib1-high-carplay-androidauto": {
    "tag": "v0.3.0",
    "name": "v0.3.0 - wireless CarPlay on MIB1 High",
@@ -469,6 +539,48 @@
    "date": "2026-12-02",
    "pre": false,
    "url": "https://github.com/jroark/rnse-sdbridge/commits"
+  },
+  "dronchik123124/VAG-Flash": {
+   "tag": "",
+   "name": "",
+   "date": "2026-12-27",
+   "pre": false,
+   "url": "https://github.com/dronchik123124/VAG-Flash/commits"
+  },
+  "zakklmv/wireless-carplay-altscreen-dongles": {
+   "tag": "",
+   "name": "",
+   "date": "2026-12-24",
+   "pre": false,
+   "url": "https://github.com/zakklmv/wireless-carplay-altscreen-dongles/commits"
+  },
+  "mib2h/mib2h-settings": {
+   "tag": "",
+   "name": "",
+   "date": "2026-12-29",
+   "pre": false,
+   "url": "https://github.com/mib2h/mib2h-settings/commits"
+  },
+  "jiangbo2571/MST2-CarPlay-Maps": {
+   "tag": "",
+   "name": "",
+   "date": "2026-10-26",
+   "pre": false,
+   "url": "https://github.com/jiangbo2571/MST2-CarPlay-Maps/commits"
+  },
+  "vag-mib/MHI2-C7PA_1006_2-Carplay-Maps": {
+   "tag": "",
+   "name": "",
+   "date": "2026-12-07",
+   "pre": false,
+   "url": "https://github.com/vag-mib/MHI2-C7PA_1006_2-Carplay-Maps/commits"
+  },
+  "binarybase/mhi2-touchpad-fix": {
+   "tag": "",
+   "name": "",
+   "date": "2026-07-08",
+   "pre": false,
+   "url": "https://github.com/binarybase/mhi2-touchpad-fix/commits"
   }
  }
 }

@@ -61,6 +61,16 @@ REPOS = [
     "aslaniar/mib3-carplay-cluster",
     "blc1996/mib3-carplay-cluster",
     "lipedesign/mib3-moi3-altscreen",
+    "fifthBro/mh2p-cluster",
+    "LawPaul/MH2p_SD_ModKit",
+    "LawPaul/MH2p_CarPlay_FullScreen",
+    "audijiJQ/AUDI_MH2P_Altscreen_Carplay-maps",
+    "omonob/Audi-MH2P-CarPlay-Maps",
+    "jilleb/lg-moi3-hmi-plus",
+    "lonsdaleite/lg-moi3-fixes",
+    "edzenis/mib2high-carplay-altscreen-rgi",
+    "tfourj/MIB2-Patcher",
+    "rkasinsky/audi-MIBDash",
     "Gadzhovski/mib1-high-carplay-androidauto",
     "jilleb/mib1-toolbox",
     "rtammekivi/mmi3g-endgame",
@@ -80,7 +90,14 @@ REPOS = [
 ]
 
 # Doar urmărite: NU apar în ghid, dar o schimbare la ele deschide tot un issue de notificare.
-WATCH = {}
+WATCH = {
+    "dronchik123124/VAG-Flash": "unealtă din secțiunea 7",
+    "zakklmv/wireless-carplay-altscreen-dongles": "adaptoare, secțiunea 6",
+    "mib2h/mib2h-settings": "pagină de setări, în test",
+    "jiangbo2571/MST2-CarPlay-Maps": "Technisat China P0478T, versiune de test",
+    "vag-mib/MHI2-C7PA_1006_2-Carplay-Maps": "Audi A6L China",
+    "binarybase/mhi2-touchpad-fix": "touchpad A7, P3634",
+}
 
 TOKEN = os.environ.get("GITHUB_TOKEN", "")
 try:
