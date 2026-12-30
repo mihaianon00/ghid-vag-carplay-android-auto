@@ -2,6 +2,8 @@
 
 Ghid pentru începători: alegi unitatea multimedia a mașinii și vezi ce proiecte gratuite există, pe ce versiuni s-au încercat și ce îți trebuie. 78 de proiecte, pentru MIB1, MIB2 Standard (Delphi și Technisat), MIB2 High, Audi MHI2Q, MIB2+ (MH2p), MIB3, MMI 3G, RCD 330, RNS-E și Porsche PCM4.
 
+Are pași cu desene, unul câte unul, pentru fiecare unitate, pentru iPhone și Android: pe cablu, cu adaptor wireless sau cu un proiect gratuit. Pașii pentru proiecte vin din paginile autorilor; noi nu i-am încercat. Ghidul nu explică activarea fără drept a funcțiilor plătite.
+
 - **Pagina:** https://mihaianon00.github.io/ghid-vag-carplay-android-auto/
 - **Descarcă:** [ghid-vag-carplay-android-auto.html](ghid-vag-carplay-android-auto.html) (un singur fișier, se deschide în orice browser)
 - **Pentru BMW:** [ghid-bmw-carplay-android-auto](https://github.com/mihaianon00/ghid-bmw-carplay-android-auto)
