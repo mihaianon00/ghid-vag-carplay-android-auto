@@ -12,6 +12,7 @@ from datetime import datetime, timezone
 REPOS = [
     "costyn33l/MST2-Delphi-CP-AA-Maps-Waze-on-VC",
     "tetesh/mst2-delphi-mod",
+    "nfs070591-bit/mib2-delphi-wireless-aa",
     "Matze89x/mst2d-carplay-aid",
     "Unzensiert/mib2-delphi-carplay-cluster",
     "tehfalcon-vw/mst2-nar-carplay-maps",

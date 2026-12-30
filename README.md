@@ -1,6 +1,6 @@
 # Ghid: CarPlay, Android Auto și harta în bord pe VW, Audi, Škoda și SEAT
 
-Ghid pentru începători: alegi unitatea multimedia a mașinii și vezi ce proiecte gratuite există, pe ce versiuni s-au încercat și ce îți trebuie. 77 de proiecte, pentru MIB1, MIB2 Standard (Delphi și Technisat), MIB2 High, Audi MHI2Q, MIB2+ (MH2p), MIB3, MMI 3G, RCD 330, RNS-E și Porsche PCM4.
+Ghid pentru începători: alegi unitatea multimedia a mașinii și vezi ce proiecte gratuite există, pe ce versiuni s-au încercat și ce îți trebuie. 78 de proiecte, pentru MIB1, MIB2 Standard (Delphi și Technisat), MIB2 High, Audi MHI2Q, MIB2+ (MH2p), MIB3, MMI 3G, RCD 330, RNS-E și Porsche PCM4.
 
 - **Pagina:** https://mihaianon00.github.io/ghid-vag-carplay-android-auto/
 - **Descarcă:** [ghid-vag-carplay-android-auto.html](ghid-vag-carplay-android-auto.html) (un singur fișier, se deschide în orice browser)
