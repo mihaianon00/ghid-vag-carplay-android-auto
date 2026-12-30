@@ -1,0 +1,54 @@
+# Verifică zilnic ultimele versiuni ale proiectelor din ghid și actualizează versiuni.json (pagina le afișează singură).
+# Când apare o versiune nouă, deschide un issue de notificare, ca textul de compatibilitate să fie verificat de un om.
+name: Actualizare versiuni
+
+on:
+  schedule:
+    - cron: "17 5 * * *"   # zilnic, 05:17 UTC
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  issues: write
+  pages: write
+
+concurrency:
+  group: versiuni
+  cancel-in-progress: false
+
+jobs:
+  versiuni:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Citește versiunile
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python3 scripts/actualizeaza_versiuni.py
+
+      - name: Salvează dacă s-a schimbat ceva
+        id: save
+        run: |
+          if git diff --quiet -- versiuni.json; then
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add versiuni.json
+          git commit -m "Actualizare automată versiuni"
+          git push
+          echo "changed=true" >> "$GITHUB_OUTPUT"
+
+      - name: Reconstruiește pagina
+        if: steps.save.outputs.changed == 'true'
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: gh api -X POST "repos/${{ github.repository }}/pages/builds" || true
+
+      - name: Notificare (issue) pentru versiuni noi
+        if: steps.save.outputs.changed == 'true' && hashFiles('schimbari.md') != ''
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: gh issue create --repo "${{ github.repository }}" --title "Versiuni noi la proiecte ($(date -u +%Y-%m-%d))" --body-file schimbari.md

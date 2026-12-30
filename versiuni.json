@@ -1,0 +1,474 @@
+{
+ "verificat": "2026-12-30",
+ "proiecte": {
+  "costyn33l/MST2-Delphi-CP-AA-Maps-Waze-on-VC": {
+   "tag": "",
+   "name": "",
+   "date": "2026-12-28",
+   "pre": false,
+   "url": "https://github.com/costyn33l/MST2-Delphi-CP-AA-Maps-Waze-on-VC/commits"
+  },
+  "tetesh/mst2-delphi-mod": {
+   "tag": "v1.0.5",
+   "name": "1.0.5",
+   "date": "2026-12-25",
+   "pre": false,
+   "url": "https://github.com/tetesh/mst2-delphi-mod/releases/tag/v1.0.5"
+  },
+  "Matze89x/mst2d-carplay-aid": {
+   "tag": "",
+   "name": "",
+   "date": "2026-12-30",
+   "pre": false,
+   "url": "https://github.com/Matze89x/mst2d-carplay-aid/commits"
+  },
+  "Unzensiert/mib2-delphi-carplay-cluster": {
+   "tag": "",
+   "name": "",
+   "date": "2026-12-29",
+   "pre": false,
+   "url": "https://github.com/Unzensiert/mib2-delphi-carplay-cluster/commits"
+  },
+  "tehfalcon-vw/mst2-nar-carplay-maps": {
+   "tag": "v0.1.0-beta.1",
+   "name": "MST2 P0867D CarPlay Maps beta 1",
+   "date": "2026-11-02",
+   "pre": true,
+   "url": "https://github.com/tehfalcon-vw/mst2-nar-carplay-maps/releases/tag/v0.1.0-beta.1"
+  },
+  "Hayumss/VW-Polo-Android-Auto-Navigation-Cluster-Virtual-Cockpit": {
+   "tag": "v2.0",
+   "name": "RQL 2.0 : navigation CarPlay et Android Auto sur le Virtual Cockpit",
+   "date": "2026-12-28",
+   "pre": false,
+   "url": "https://github.com/Hayumss/VW-Polo-Android-Auto-Navigation-Cluster-Virtual-Cockpit/releases/tag/v2.0"
+  },
+  "orzech1994/mib2-delphi-airplay": {
+   "tag": "v6",
+   "name": "AirPlay 6",
+   "date": "2026-12-28",
+   "pre": true,
+   "url": "https://github.com/orzech1994/mib2-delphi-airplay/releases/tag/v6"
+  },
+  "olli991/mib-std2-pq-zr-toolbox": {
+   "tag": "v1.5.1",
+   "name": "v1.5.1",
+   "date": "2026-11-03",
+   "pre": false,
+   "url": "https://github.com/olli991/mib-std2-pq-zr-toolbox/releases/tag/v1.5.1"
+  },
+  "kkrvch/mib-std2-wirelessbridge": {
+   "tag": "",
+   "name": "",
+   "date": "2026-12-28",
+   "pre": false,
+   "url": "https://github.com/kkrvch/mib-std2-wirelessbridge/commits"
+  },
+  "perkthefox/mst2-cluster-nav": {
+   "tag": "v1.1.2",
+   "name": "v1.1.2 — Fix unexpected deactivation after short wakes",
+   "date": "2026-12-24",
+   "pre": false,
+   "url": "https://github.com/perkthefox/mst2-cluster-nav/releases/tag/v1.1.2"
+  },
+  "webbug-dev/mst2-cluster-nav-android-auto": {
+   "tag": "v1.2",
+   "name": "v1.2 — sharp map at the cluster's exact size",
+   "date": "2026-11-19",
+   "pre": false,
+   "url": "https://github.com/webbug-dev/mst2-cluster-nav-android-auto/releases/tag/v1.2"
+  },
+  "xPaiiN/mst2-carplay-vc": {
+   "tag": "v3.0",
+   "name": "v3.0 - Christmas Update 🎄💝",
+   "date": "2026-12-28",
+   "pre": false,
+   "url": "https://github.com/xPaiiN/mst2-carplay-vc/releases/tag/v3.0"
+  },
+  "kkrvch/mib-std2-kombibridge": {
+   "tag": "",
+   "name": "",
+   "date": "2026-12-23",
+   "pre": false,
+   "url": "https://github.com/kkrvch/mib-std2-kombibridge/commits"
+  },
+  "MrGame11/mib-std2-AAtoKombi": {
+   "tag": "",
+   "name": "",
+   "date": "2026-10-29",
+   "pre": false,
+   "url": "https://github.com/MrGame11/mib-std2-AAtoKombi/commits"
+  },
+  "tehfalcon-vw/MIB2-PQ-Patches": {
+   "tag": "v1.0.0-rc.5",
+   "name": "PQ Patches 1.0.0-rc.5 · Regional support, WirelessBridge and guided recovery",
+   "date": "2026-12-27",
+   "pre": true,
+   "url": "https://github.com/tehfalcon-vw/MIB2-PQ-Patches/releases/tag/v1.0.0-rc.5"
+  },
+  "TsvetomirGT/mst2-carplay-navigation-mfd": {
+   "tag": "v1.1.1-pq93-arrows-2",
+   "name": "v1.1.1-pq93-arrows-2",
+   "date": "2026-12-22",
+   "pre": false,
+   "url": "https://github.com/TsvetomirGT/mst2-carplay-navigation-mfd/releases/tag/v1.1.1-pq93-arrows-2"
+  },
+  "Adamantyn/mib2-std-bt-cover-art": {
+   "tag": "",
+   "name": "",
+   "date": "2026-12-21",
+   "pre": false,
+   "url": "https://github.com/Adamantyn/mib2-std-bt-cover-art/commits"
+  },
+  "1mikew/mst2-altscreen-carplay": {
+   "tag": "",
+   "name": "",
+   "date": "2026-11-25",
+   "pre": false,
+   "url": "https://github.com/1mikew/mst2-altscreen-carplay/commits"
+  },
+  "mrfixpl/mib-std2-skins-customization": {
+   "tag": "",
+   "name": "",
+   "date": "2025-09-18",
+   "pre": false,
+   "url": "https://github.com/mrfixpl/mib-std2-skins-customization/commits"
+  },
+  "mib2h/mib2h-cluster-map": {
+   "tag": "v1.2.26",
+   "name": "v1.2.26",
+   "date": "2026-12-29",
+   "pre": false,
+   "url": "https://github.com/mib2h/mib2h-cluster-map/releases/tag/v1.2.26"
+  },
+  "mib2h/mib2h-wireless": {
+   "tag": "v0.1.0-test5",
+   "name": "v0.1.0-test5 (TEST BUILD)",
+   "date": "2026-12-29",
+   "pre": true,
+   "url": "https://github.com/mib2h/mib2h-wireless/releases/tag/v0.1.0-test5"
+  },
+  "chrzanowy/mhi2-wireless-carplay": {
+   "tag": "",
+   "name": "",
+   "date": "2026-12-23",
+   "pre": false,
+   "url": "https://github.com/chrzanowy/mhi2-wireless-carplay/commits"
+  },
+  "chrzanowy/mhi2-aid-carplay": {
+   "tag": "v2.2.3",
+   "name": "v2.2.3",
+   "date": "2026-12-23",
+   "pre": false,
+   "url": "https://github.com/chrzanowy/mhi2-aid-carplay/releases/tag/v2.2.3"
+  },
+  "omonob/VW-MHI2-Wireless-Carplay-Maps": {
+   "tag": "v3.2",
+   "name": "Wireless CarPlay Maps V3.2",
+   "date": "2026-11-17",
+   "pre": true,
+   "url": "https://github.com/omonob/VW-MHI2-Wireless-Carplay-Maps/releases/tag/v3.2"
+  },
+  "AMDFX60/mib-cluster-map": {
+   "tag": "v1.4.3-skoda",
+   "name": "MIB Cluster Map for Skoda v1.4.3: quicker menus, no crash at disconnect",
+   "date": "2026-12-10",
+   "pre": false,
+   "url": "https://github.com/AMDFX60/mib-cluster-map/releases/tag/v1.4.3-skoda"
+  },
+  "mib2h/mib2h-android-auto-vc": {
+   "tag": "v0.1.5-beta4",
+   "name": "0.1.5-beta4",
+   "date": "2026-10-25",
+   "pre": true,
+   "url": "https://github.com/mib2h/mib2h-android-auto-vc/releases/tag/v0.1.5-beta4"
+  },
+  "harman-f/MHI2_navignore": {
+   "tag": "",
+   "name": "",
+   "date": "2026-09-28",
+   "pre": false,
+   "url": "https://github.com/harman-f/MHI2_navignore/commits"
+  },
+  "harman-f/mhi2_altscreen_carplay": {
+   "tag": "",
+   "name": "",
+   "date": "2026-12-24",
+   "pre": false,
+   "url": "https://github.com/harman-f/mhi2_altscreen_carplay/commits"
+  },
+  "Mr-MIBonk/M.I.B._More-Incredible-Bash": {
+   "tag": "V3.8.0",
+   "name": "CarPlay Maps VC omonob (QCDWJ) Edition",
+   "date": "2026-10-07",
+   "pre": true,
+   "url": "https://github.com/Mr-MIBonk/M.I.B._More-Incredible-Bash/releases/tag/V3.8.0"
+  },
+  "jilleb/mib2-toolbox": {
+   "tag": "v4.1",
+   "name": "v4.1 - Even more major updates",
+   "date": "2021-02-27",
+   "pre": false,
+   "url": "https://github.com/jilleb/mib2-toolbox/releases/tag/v4.1"
+  },
+  "OneB1t/VcMOSTRenderMqb": {
+   "tag": "release_0.1.2",
+   "name": "0.1.2",
+   "date": "2026-04-02",
+   "pre": false,
+   "url": "https://github.com/OneB1t/VcMOSTRenderMqb/releases/tag/release_0.1.2"
+  },
+  "congobg/Audi_WiFi_SmartPhone_AltScreen": {
+   "tag": "5.9",
+   "name": "New Day (5.9)",
+   "date": "2026-12-28",
+   "pre": false,
+   "url": "https://github.com/congobg/Audi_WiFi_SmartPhone_AltScreen/releases/tag/5.9"
+  },
+  "chefranov/mhi2-au37x-carplay": {
+   "tag": "test-swipe-3",
+   "name": "Test build: touchpad trace (test-swipe-3)",
+   "date": "2026-12-26",
+   "pre": true,
+   "url": "https://github.com/chefranov/mhi2-au37x-carplay/releases/tag/test-swipe-3"
+  },
+  "top11r/mhi2-aug22-carplay": {
+   "tag": "k3346-v1.8.0",
+   "name": "k3346-v1.8.0",
+   "date": "2026-12-07",
+   "pre": false,
+   "url": "https://github.com/top11r/mhi2-aug22-carplay/releases/tag/k3346-v1.8.0"
+  },
+  "ProManiFest2122/mhi2-k3346-carplay-vc": {
+   "tag": "v2.0.1-rc5",
+   "name": "2.0.1-rc5 (test build: HUD)",
+   "date": "2026-11-17",
+   "pre": true,
+   "url": "https://github.com/ProManiFest2122/mhi2-k3346-carplay-vc/releases/tag/v2.0.1-rc5"
+  },
+  "emotional-lau/Audi-MHI2-Wireless-CarPlay": {
+   "tag": "v1.1.0",
+   "name": "v1.1.0",
+   "date": "2026-12-29",
+   "pre": false,
+   "url": "https://github.com/emotional-lau/Audi-MHI2-Wireless-CarPlay/releases/tag/v1.1.0"
+  },
+  "Tristar10/audi-tt-8s-altscreen": {
+   "tag": "v1.0.2",
+   "name": "V1.0.2",
+   "date": "2026-12-25",
+   "pre": false,
+   "url": "https://github.com/Tristar10/audi-tt-8s-altscreen/releases/tag/v1.0.2"
+  },
+  "ekuka86/audi-mhi2-carplay-hud": {
+   "tag": "",
+   "name": "",
+   "date": "2026-10-26",
+   "pre": false,
+   "url": "https://github.com/ekuka86/audi-mhi2-carplay-hud/commits"
+  },
+  "MacRayItSolutions/startray": {
+   "tag": "",
+   "name": "",
+   "date": "2026-12-25",
+   "pre": false,
+   "url": "https://github.com/MacRayItSolutions/startray/commits"
+  },
+  "luka-dev/mib2q-carplay-rgi": {
+   "tag": "MHI2Q-2026-12-19",
+   "name": "MHI2Q-2026-12-19 — SCENE UpMix, Dolby Atmos Tuning & Dual-Screen Navigation",
+   "date": "2026-12-19",
+   "pre": false,
+   "url": "https://github.com/luka-dev/mib2q-carplay-rgi/releases/tag/MHI2Q-2026-12-19"
+  },
+  "kamgurgul/mib2q-carplay": {
+   "tag": "v1.8",
+   "name": "mib2q-carplay 1.8",
+   "date": "2026-12-27",
+   "pre": false,
+   "url": "https://github.com/kamgurgul/mib2q-carplay/releases/tag/v1.8"
+  },
+  "daszyp/MIBFlow-MHI2Q-CarPlay-AndroidAuto-VirtualCockpit": {
+   "tag": "v1.0.3",
+   "name": "MIBFlow 1.0.3",
+   "date": "2026-11-27",
+   "pre": false,
+   "url": "https://github.com/daszyp/MIBFlow-MHI2Q-CarPlay-AndroidAuto-VirtualCockpit/releases/tag/v1.0.3"
+  },
+  "corashina/mibsi-cluster-bridge": {
+   "tag": "",
+   "name": "",
+   "date": "2026-11-30",
+   "pre": false,
+   "url": "https://github.com/corashina/mibsi-cluster-bridge/commits"
+  },
+  "yuedizhibo/MHI2Q-CarPlay-AltScreen": {
+   "tag": "v3.8-fix1",
+   "name": "V3.8Fix1",
+   "date": "2026-10-21",
+   "pre": false,
+   "url": "https://github.com/yuedizhibo/MHI2Q-CarPlay-AltScreen/releases/tag/v3.8-fix1"
+  },
+  "Lanye-z/MHI2Q-CarPlay-MMI-Mirror": {
+   "tag": "",
+   "name": "",
+   "date": "2026-10-09",
+   "pre": false,
+   "url": "https://github.com/Lanye-z/MHI2Q-CarPlay-MMI-Mirror/commits"
+  },
+  "wrngwrld/mmi-car-customizer": {
+   "tag": "v1.9-beta36",
+   "name": "MMI car customizer v1.9-beta36",
+   "date": "2026-12-29",
+   "pre": true,
+   "url": "https://github.com/wrngwrld/mmi-car-customizer/releases/tag/v1.9-beta36"
+  },
+  "n3oka/MOI3-LG-VW-HMI-enhancements": {
+   "tag": "1135",
+   "name": "1135 - Release",
+   "date": "2026-12-27",
+   "pre": false,
+   "url": "https://github.com/n3oka/MOI3-LG-VW-HMI-enhancements/releases/tag/1135"
+  },
+  "bolo9823/MIB3-LG-Toolbox": {
+   "tag": "",
+   "name": "",
+   "date": "2026-12-21",
+   "pre": false,
+   "url": "https://github.com/bolo9823/MIB3-LG-Toolbox/commits"
+  },
+  "aslaniar/mib3-carplay-cluster": {
+   "tag": "",
+   "name": "",
+   "date": "2026-12-11",
+   "pre": false,
+   "url": "https://github.com/aslaniar/mib3-carplay-cluster/commits"
+  },
+  "blc1996/mib3-carplay-cluster": {
+   "tag": "",
+   "name": "",
+   "date": "2026-12-25",
+   "pre": false,
+   "url": "https://github.com/blc1996/mib3-carplay-cluster/commits"
+  },
+  "lipedesign/mib3-moi3-altscreen": {
+   "tag": "",
+   "name": "",
+   "date": "2026-10-20",
+   "pre": false,
+   "url": "https://github.com/lipedesign/mib3-moi3-altscreen/commits"
+  },
+  "Gadzhovski/mib1-high-carplay-androidauto": {
+   "tag": "v0.3.0",
+   "name": "v0.3.0 - wireless CarPlay on MIB1 High",
+   "date": "2026-12-13",
+   "pre": false,
+   "url": "https://github.com/Gadzhovski/mib1-high-carplay-androidauto/releases/tag/v0.3.0"
+  },
+  "jilleb/mib1-toolbox": {
+   "tag": "",
+   "name": "",
+   "date": "2020-05-27",
+   "pre": false,
+   "url": "https://github.com/jilleb/mib1-toolbox/commits"
+  },
+  "rtammekivi/mmi3g-endgame": {
+   "tag": "nightly",
+   "name": "Nightly 97bbba1 (untested)",
+   "date": "2026-12-28",
+   "pre": true,
+   "url": "https://github.com/rtammekivi/mmi3g-endgame/releases/tag/nightly"
+  },
+  "Albatoruz/MMI-3G-Plus-reloaded": {
+   "tag": "v0.5.6-beta",
+   "name": "v0.5.6 Beta: small fixes and a detailed button log",
+   "date": "2026-12-27",
+   "pre": true,
+   "url": "https://github.com/Albatoruz/MMI-3G-Plus-reloaded/releases/tag/v0.5.6-beta"
+  },
+  "Ervins29/mmi3gp-carplay": {
+   "tag": "",
+   "name": "",
+   "date": "2026-12-19",
+   "pre": false,
+   "url": "https://github.com/Ervins29/mmi3gp-carplay/commits"
+  },
+  "50bvd/mmi3g-green-menu-activator": {
+   "tag": "v1.2.0",
+   "name": "v1.2.0",
+   "date": "2026-09-30",
+   "pre": false,
+   "url": "https://github.com/50bvd/mmi3g-green-menu-activator/releases/tag/v1.2.0"
+  },
+  "dniHze/desay-rcd330-android-auto": {
+   "tag": "",
+   "name": "",
+   "date": "2026-12-15",
+   "pre": false,
+   "url": "https://github.com/dniHze/desay-rcd330-android-auto/commits"
+  },
+  "mofman/vw-rcd330-desay-b-version-air": {
+   "tag": "",
+   "name": "",
+   "date": "2026-12-17",
+   "pre": false,
+   "url": "https://github.com/mofman/vw-rcd330-desay-b-version-air/commits"
+  },
+  "DinTonic/rcd330-noname-redux": {
+   "tag": "",
+   "name": "",
+   "date": "2026-12-27",
+   "pre": false,
+   "url": "https://github.com/DinTonic/rcd330-noname-redux/commits"
+  },
+  "ergosteur/rcd330-noname-mods": {
+   "tag": "v0.1.53",
+   "name": "v0.1.53 — homebrew launcher, USB-Ethernet SSH, fast image viewer",
+   "date": "2026-12-19",
+   "pre": false,
+   "url": "https://github.com/ergosteur/rcd330-noname-mods/releases/tag/v0.1.53"
+  },
+  "CorsairCat/mhi2-pcm4-carplay-alt-cluster": {
+   "tag": "v0.8.0-rc4",
+   "name": "v0.8.0-rc4 Fix on MU1101 and MU1022",
+   "date": "2026-12-30",
+   "pre": true,
+   "url": "https://github.com/CorsairCat/mhi2-pcm4-carplay-alt-cluster/releases/tag/v0.8.0-rc4"
+  },
+  "a78c7/touareg-cn-carplay-mods": {
+   "tag": "v25.4.4",
+   "name": "v25.4.4",
+   "date": "2026-12-25",
+   "pre": false,
+   "url": "https://github.com/a78c7/touareg-cn-carplay-mods/releases/tag/v25.4.4"
+  },
+  "congobg/MST2_EU_AU_P0962D_CP_AA_BG": {
+   "tag": "",
+   "name": "",
+   "date": "2026-12-14",
+   "pre": false,
+   "url": "https://github.com/congobg/MST2_EU_AU_P0962D_CP_AA_BG/commits"
+  },
+  "korni92/RNS-E-Hudiy": {
+   "tag": "",
+   "name": "",
+   "date": "2026-04-05",
+   "pre": false,
+   "url": "https://github.com/korni92/RNS-E-Hudiy/commits"
+  },
+  "noobychris/audi-can-rpi": {
+   "tag": "v1.0",
+   "name": "v1.0 – Hudiy & OpenAuto Pro Support",
+   "date": "2026-07-07",
+   "pre": false,
+   "url": "https://github.com/noobychris/audi-can-rpi/releases/tag/v1.0"
+  },
+  "jroark/rnse-sdbridge": {
+   "tag": "",
+   "name": "",
+   "date": "2026-12-02",
+   "pre": false,
+   "url": "https://github.com/jroark/rnse-sdbridge/commits"
+  }
+ }
+}
