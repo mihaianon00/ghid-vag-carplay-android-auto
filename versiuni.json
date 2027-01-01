@@ -1,5 +1,5 @@
 {
- "verificat": "2026-12-31",
+ "verificat": "2027-01-01",
  "proiecte": {
   "costyn33l/MST2-Delphi-CP-AA-Maps-Waze-on-VC": {
    "tag": "",
@@ -107,11 +107,11 @@
    "url": "https://github.com/MrGame11/mib-std2-AAtoKombi/commits"
   },
   "tehfalcon-vw/MIB2-PQ-Patches": {
-   "tag": "v1.0.0-rc.6",
-   "name": "PQ Patches 1.0.0-rc.6 · Optional US/EU camera fix",
-   "date": "2026-12-31",
+   "tag": "v1.0.0-rc.8",
+   "name": "PQ Patches 1.0.0-rc.8",
+   "date": "2027-01-01",
    "pre": true,
-   "url": "https://github.com/tehfalcon-vw/MIB2-PQ-Patches/releases/tag/v1.0.0-rc.6"
+   "url": "https://github.com/tehfalcon-vw/MIB2-PQ-Patches/releases/tag/v1.0.0-rc.8"
   },
   "TsvetomirGT/mst2-carplay-navigation-mfd": {
    "tag": "v1.1.1-pq93-arrows-2",
@@ -149,11 +149,11 @@
    "url": "https://github.com/mib2h/mib2h-cluster-map/releases/tag/v1.2.26"
   },
   "mib2h/mib2h-wireless": {
-   "tag": "v0.1.0-test5",
-   "name": "v0.1.0-test5 (TEST BUILD)",
-   "date": "2026-12-29",
+   "tag": "v0.1.0-test6",
+   "name": "v0.1.0-test6 (TEST BUILD)",
+   "date": "2027-01-01",
    "pre": true,
-   "url": "https://github.com/mib2h/mib2h-wireless/releases/tag/v0.1.0-test5"
+   "url": "https://github.com/mib2h/mib2h-wireless/releases/tag/v0.1.0-test6"
   },
   "chrzanowy/mhi2-wireless-carplay": {
    "tag": "",
@@ -233,11 +233,11 @@
    "url": "https://github.com/congobg/Audi_WiFi_SmartPhone_AltScreen/releases/tag/5.9"
   },
   "chefranov/mhi2-au37x-carplay": {
-   "tag": "test-two-phones",
-   "name": "test-two-phones: switching between two iPhones over wireless CarPlay",
-   "date": "2026-12-30",
-   "pre": true,
-   "url": "https://github.com/chefranov/mhi2-au37x-carplay/releases/tag/test-two-phones"
+   "tag": "v1.2.16",
+   "name": "v1.2.16",
+   "date": "2027-01-01",
+   "pre": false,
+   "url": "https://github.com/chefranov/mhi2-au37x-carplay/releases/tag/v1.2.16"
   },
   "top11r/mhi2-aug22-carplay": {
    "tag": "k3346-v1.8.0",
@@ -324,11 +324,11 @@
    "url": "https://github.com/Lanye-z/MHI2Q-CarPlay-MMI-Mirror/commits"
   },
   "wrngwrld/mmi-car-customizer": {
-   "tag": "v1.9.1",
-   "name": "MMI car customizer v1.9.1",
-   "date": "2026-12-31",
-   "pre": false,
-   "url": "https://github.com/wrngwrld/mmi-car-customizer/releases/tag/v1.9.1"
+   "tag": "v1.10-beta15",
+   "name": "MMI car customizer v1.10-beta15",
+   "date": "2027-01-01",
+   "pre": true,
+   "url": "https://github.com/wrngwrld/mmi-car-customizer/releases/tag/v1.10-beta15"
   },
   "n3oka/MOI3-LG-VW-HMI-enhancements": {
    "tag": "1138",
@@ -347,7 +347,7 @@
   "aslaniar/mib3-carplay-cluster": {
    "tag": "",
    "name": "",
-   "date": "2026-12-11",
+   "date": "2027-01-01",
    "pre": false,
    "url": "https://github.com/aslaniar/mib3-carplay-cluster/commits"
   },
@@ -451,7 +451,7 @@
   },
   "rtammekivi/mmi3g-endgame": {
    "tag": "nightly",
-   "name": "Nightly 4a90ab6 (untested)",
+   "name": "Nightly e624f6a (untested)",
    "date": "2026-12-28",
    "pre": true,
    "url": "https://github.com/rtammekivi/mmi3g-endgame/releases/tag/nightly"
@@ -471,11 +471,11 @@
    "url": "https://github.com/Ervins29/mmi3gp-carplay/commits"
   },
   "50bvd/mmi3g-green-menu-activator": {
-   "tag": "v1.2.1",
-   "name": "v1.2.1",
-   "date": "2026-12-31",
+   "tag": "v1.2.2",
+   "name": "v1.2.2",
+   "date": "2027-01-01",
    "pre": false,
-   "url": "https://github.com/50bvd/mmi3g-green-menu-activator/releases/tag/v1.2.1"
+   "url": "https://github.com/50bvd/mmi3g-green-menu-activator/releases/tag/v1.2.2"
   },
   "dniHze/desay-rcd330-android-auto": {
    "tag": "",
@@ -506,11 +506,11 @@
    "url": "https://github.com/ergosteur/rcd330-noname-mods/releases/tag/v0.1.53"
   },
   "CorsairCat/mhi2-pcm4-carplay-alt-cluster": {
-   "tag": "v0.8.0",
-   "name": "v0.8.0 Wireless CarPlay and State Machine Based Handling",
-   "date": "2026-12-30",
+   "tag": "v0.8.4-rc2",
+   "name": "V0.8.4-rc2 Bug fix on wired disconnect then wireless",
+   "date": "2026-12-31",
    "pre": false,
-   "url": "https://github.com/CorsairCat/mhi2-pcm4-carplay-alt-cluster/releases/tag/v0.8.0"
+   "url": "https://github.com/CorsairCat/mhi2-pcm4-carplay-alt-cluster/releases/tag/v0.8.4-rc2"
   },
   "a78c7/touareg-cn-carplay-mods": {
    "tag": "v25.4.4",
