@@ -1,5 +1,5 @@
 {
- "verificat": "2027-01-01",
+ "verificat": "2027-01-02",
  "proiecte": {
   "costyn33l/MST2-Delphi-CP-AA-Maps-Waze-on-VC": {
    "tag": "",
@@ -23,11 +23,11 @@
    "url": "https://github.com/nfs070591-bit/mib2-delphi-wireless-aa/commits"
   },
   "Matze89x/mst2d-carplay-aid": {
-   "tag": "v0.5.0",
-   "name": "MST2 CarPlay AID 0.5.0 Public Beta",
-   "date": "2026-12-31",
+   "tag": "v0.5.2",
+   "name": "MST2 CarPlay AID 0.5.2 Public Beta",
+   "date": "2027-01-02",
    "pre": true,
-   "url": "https://github.com/Matze89x/mst2d-carplay-aid/releases/tag/v0.5.0"
+   "url": "https://github.com/Matze89x/mst2d-carplay-aid/releases/tag/v0.5.2"
   },
   "Unzensiert/mib2-delphi-carplay-cluster": {
    "tag": "",
@@ -107,11 +107,11 @@
    "url": "https://github.com/MrGame11/mib-std2-AAtoKombi/commits"
   },
   "tehfalcon-vw/MIB2-PQ-Patches": {
-   "tag": "v1.0.0-rc.8",
-   "name": "PQ Patches 1.0.0-rc.8",
-   "date": "2027-01-01",
+   "tag": "v1.0.0-rc.9",
+   "name": "PQ Patches 1.0.0-rc.9",
+   "date": "2027-01-02",
    "pre": true,
-   "url": "https://github.com/tehfalcon-vw/MIB2-PQ-Patches/releases/tag/v1.0.0-rc.8"
+   "url": "https://github.com/tehfalcon-vw/MIB2-PQ-Patches/releases/tag/v1.0.0-rc.9"
   },
   "TsvetomirGT/mst2-carplay-navigation-mfd": {
    "tag": "v1.1.1-pq93-arrows-2",
@@ -149,11 +149,11 @@
    "url": "https://github.com/mib2h/mib2h-cluster-map/releases/tag/v1.2.26"
   },
   "mib2h/mib2h-wireless": {
-   "tag": "v0.1.0-test6",
-   "name": "v0.1.0-test6 (TEST BUILD)",
+   "tag": "v0.1.0-test7",
+   "name": "v0.1.0-test7 (TEST BUILD)",
    "date": "2027-01-01",
    "pre": true,
-   "url": "https://github.com/mib2h/mib2h-wireless/releases/tag/v0.1.0-test6"
+   "url": "https://github.com/mib2h/mib2h-wireless/releases/tag/v0.1.0-test7"
   },
   "chrzanowy/mhi2-wireless-carplay": {
    "tag": "",
@@ -233,18 +233,18 @@
    "url": "https://github.com/congobg/Audi_WiFi_SmartPhone_AltScreen/releases/tag/5.9"
   },
   "chefranov/mhi2-au37x-carplay": {
-   "tag": "v1.2.16",
-   "name": "v1.2.16",
-   "date": "2027-01-01",
-   "pre": false,
-   "url": "https://github.com/chefranov/mhi2-au37x-carplay/releases/tag/v1.2.16"
+   "tag": "test-map-position",
+   "name": "test-map-position: the card and the car on the cluster map",
+   "date": "2027-01-02",
+   "pre": true,
+   "url": "https://github.com/chefranov/mhi2-au37x-carplay/releases/tag/test-map-position"
   },
   "top11r/mhi2-aug22-carplay": {
-   "tag": "k3346-v1.8.0",
-   "name": "k3346-v1.8.0",
-   "date": "2026-12-07",
+   "tag": "k3346-v1.9.2",
+   "name": "k3346-v1.9.2",
+   "date": "2027-01-01",
    "pre": false,
-   "url": "https://github.com/top11r/mhi2-aug22-carplay/releases/tag/k3346-v1.8.0"
+   "url": "https://github.com/top11r/mhi2-aug22-carplay/releases/tag/k3346-v1.9.2"
   },
   "ProManiFest2122/mhi2-k3346-carplay-vc": {
    "tag": "v2.0.1-rc5",
@@ -324,11 +324,11 @@
    "url": "https://github.com/Lanye-z/MHI2Q-CarPlay-MMI-Mirror/commits"
   },
   "wrngwrld/mmi-car-customizer": {
-   "tag": "v1.10-beta15",
-   "name": "MMI car customizer v1.10-beta15",
+   "tag": "v1.10",
+   "name": "MMI car customizer v1.10",
    "date": "2027-01-01",
-   "pre": true,
-   "url": "https://github.com/wrngwrld/mmi-car-customizer/releases/tag/v1.10-beta15"
+   "pre": false,
+   "url": "https://github.com/wrngwrld/mmi-car-customizer/releases/tag/v1.10"
   },
   "n3oka/MOI3-LG-VW-HMI-enhancements": {
    "tag": "1138",
@@ -451,7 +451,7 @@
   },
   "rtammekivi/mmi3g-endgame": {
    "tag": "nightly",
-   "name": "Nightly e624f6a (untested)",
+   "name": "Nightly 1c0a712 (untested)",
    "date": "2026-12-28",
    "pre": true,
    "url": "https://github.com/rtammekivi/mmi3g-endgame/releases/tag/nightly"
@@ -471,11 +471,11 @@
    "url": "https://github.com/Ervins29/mmi3gp-carplay/commits"
   },
   "50bvd/mmi3g-green-menu-activator": {
-   "tag": "v1.2.2",
-   "name": "v1.2.2",
+   "tag": "v1.2.3",
+   "name": "v1.2.3",
    "date": "2027-01-01",
    "pre": false,
-   "url": "https://github.com/50bvd/mmi3g-green-menu-activator/releases/tag/v1.2.2"
+   "url": "https://github.com/50bvd/mmi3g-green-menu-activator/releases/tag/v1.2.3"
   },
   "dniHze/desay-rcd330-android-auto": {
    "tag": "",
@@ -506,11 +506,11 @@
    "url": "https://github.com/ergosteur/rcd330-noname-mods/releases/tag/v0.1.53"
   },
   "CorsairCat/mhi2-pcm4-carplay-alt-cluster": {
-   "tag": "v0.8.4-rc2",
-   "name": "V0.8.4-rc2 Bug fix on wired disconnect then wireless",
-   "date": "2026-12-31",
-   "pre": false,
-   "url": "https://github.com/CorsairCat/mhi2-pcm4-carplay-alt-cluster/releases/tag/v0.8.4-rc2"
+   "tag": "v0.8.5-rc3",
+   "name": "v0.8.5-rc3 Wireless Connection Time Improvement",
+   "date": "2027-01-02",
+   "pre": true,
+   "url": "https://github.com/CorsairCat/mhi2-pcm4-carplay-alt-cluster/releases/tag/v0.8.5-rc3"
   },
   "a78c7/touareg-cn-carplay-mods": {
    "tag": "v25.4.4",
